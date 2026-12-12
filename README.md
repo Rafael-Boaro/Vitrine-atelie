@@ -71,7 +71,7 @@ No Windows, os mesmos comandos funcionam no PowerShell. Outros comandos: `npm ru
 
 ## Configuração
 
-O projeto não usa variáveis de ambiente. O número de WhatsApp e o texto da mensagem são constantes no início de `src/App.tsx` (`TELEFONE_WHATSAPP` e `MENSAGEM`).
+O projeto não usa variáveis de ambiente. O número de WhatsApp e o texto da mensagem são constantes no início de `src/App.tsx` (`TELEFONE_WHATSAPP` e `MENSAGEM`). Por privacidade, `TELEFONE_WHATSAPP` está preenchido com o valor de exemplo `5500900000000`; substitua pelo número comercial real antes da publicação.
 
 ## Resultados e Limitações Conhecidas
 
@@ -79,4 +79,4 @@ O projeto não usa variáveis de ambiente. O número de WhatsApp e o texto da me
 - **Limitações conhecidas:**
   - Não há testes automatizados.
   - Não há medição de desempenho (por exemplo, Lighthouse) registrada, então a otimização de carregamento se limita ao `loading="lazy"`.
-  - O conteúdo da galeria e o número de contato estão fixos no código, sem painel de edição.
+  - O conteúdo da galeria e o número de contato (atualmente um placeholder `5500900000000`) estão fixos no código, sem painel de edição.
