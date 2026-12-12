@@ -13,7 +13,7 @@ interface BebeReborn {
   imagem: string;
 }
 
-const TELEFONE_WHATSAPP = "5519994530205";
+const TELEFONE_WHATSAPP = "5500900000000";
 const MENSAGEM = "Olá Paula! Vi o site, Gostaria de saber mais sobre as encomendas!";
 const LINK_WHATSAPP = `https://wa.me/${TELEFONE_WHATSAPP}?text=${encodeURIComponent(MENSAGEM)}`;
 
